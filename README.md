@@ -11,8 +11,11 @@ I've received **High Honors at the National IT Olympics**, represented my work a
 I believe in learning by building, breaking, analyzing, and improving. My goal is to create technology that makes a meaningful impact while continuously pushing my technical capabilities further.
 
 ---
+
 # Current Job Position:
+
 - L1/L2 Security Operations Center Analyst
+- 
 ---
 
 ## 🏆 Achievements & Leadership
