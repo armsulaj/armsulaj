@@ -27,8 +27,6 @@ I believe in learning by building, breaking, analyzing, and improving. My goal i
 
 <div align="center">
 
-**Building. Securing. Innovating.**
-
 *Technology is only as powerful as what we choose to do with it.*
 
 </div>
