@@ -12,7 +12,7 @@ I believe in learning by building, breaking, analyzing, and improving. My goal i
 
 ---
 
-Current Job Position: L1/L2 Security Operations Center Analyst
+👨🏻‍💻 Current Job Position: L1/L2 Security Operations Center Analyst
 
 ---
 
