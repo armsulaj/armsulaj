@@ -12,7 +12,7 @@ I believe in learning by building, breaking, analyzing, and improving. My goal i
 
 ---
 ##Current Job Position:
-SOC Analyst L1/L2
+- L1/L2 SOC Analyst - Cyberfusion
 ---
 
 ## 🏆 Achievements & Leadership
