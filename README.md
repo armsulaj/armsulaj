@@ -25,29 +25,6 @@ I believe in learning by building, breaking, analyzing, and improving. My goal i
 
 ---
 
-## 🧰 Technologies & Tools
-
-**Development**
-
-`TypeScript` `JavaScript` `Python` `React` `React Native` `Next.js` `Expo` `Node.js` `Firebase` `Firestore` `SQLite`
-
-**Cybersecurity**
-
-`OWASP` `Penetration Testing` `Vulnerability Assessment` `Security Auditing` `SOC Operations` `Threat Analysis` `Incident Response` `CVE Research`
-
-**AI & Infrastructure**
-
-`Ollama` `LLMs` `Prompt Engineering` `Vercel` `Git` `GitHub` `REST APIs`
-
----
-
-## 🌐 Connect With Me
-
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/armsulaj)
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00.svg?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/armsulaj)
-
----
-
 <div align="center">
 
 **Building. Securing. Innovating.**
