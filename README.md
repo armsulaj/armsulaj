@@ -20,7 +20,7 @@ I believe in learning by building, breaking, analyzing, and improving. My goal i
 - 🧪 Participant — National Albanian Science Competition (EdBot AI).
 - 📰 Featured by Albanian national media, including Top Channel and RTSH.
 - 👨‍🏫 IT & Robotics Club Leader — 3 consecutive years.
-- 🚀 Founder & Developer — EdBot AI and Webshards.
+- 🚀 Founder & Developer — EdBot AI and galabri.
 
 ---
 
