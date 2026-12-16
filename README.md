@@ -1,6 +1,6 @@
 # Armend Sulaj
 
-### Cybersecurity Professional | SOC Analyst L1/L2 | Full-Stack Developer | AI Entrepreneur
+### Full-Stack Developer | SOC Analyst L1/L2 | AI Entrepreneur
 
 I'm a technology enthusiast and software engineer with a strong focus on **Cybersecurity, Security Operations, Artificial Intelligence, and Full-Stack Development**. I combine professional cybersecurity knowledge with hands-on software engineering to build, test, and develop modern applications.
 
