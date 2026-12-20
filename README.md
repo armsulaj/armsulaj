@@ -10,7 +10,7 @@ My goal is to create technology that makes a meaningful impact while continuousl
 
 ---
 
-👨🏻‍💻 Current Job Position: L1/L2 Security Operations Center Analyst
+👨🏻‍💻 Current Job Position: L1/L2 Security Operations Center (SOC) Analyst
 
 ---
 
